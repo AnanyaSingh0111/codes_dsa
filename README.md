@@ -31,6 +31,7 @@
 | [0724-find-pivot-index](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0845-longest-mountain-in-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0888-fair-candy-swap) |
@@ -359,6 +360,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1267-count-servers-that-communicate) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -448,6 +450,7 @@
 | [0179-largest-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0179-largest-number) |
 | [0621-task-scheduler](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0767-reorganize-string) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
