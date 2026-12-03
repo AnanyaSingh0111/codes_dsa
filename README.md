@@ -78,6 +78,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3096-minimum-levels-to-gain-more-points](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3096-minimum-levels-to-gain-more-points) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
@@ -474,6 +475,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2578-split-with-minimum-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2578-split-with-minimum-sum) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -567,6 +569,7 @@
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2580-count-ways-to-group-overlapping-ranges) |
 | [2747-count-zero-request-servers](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3731-find-missing-elements) |
