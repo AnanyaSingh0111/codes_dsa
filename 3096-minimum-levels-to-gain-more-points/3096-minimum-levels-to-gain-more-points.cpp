@@ -2,18 +2,20 @@ class Solution {
 public:
     int minimumLevels(vector<int>& possible) {
         int n=possible.size();
-        for(int i=0;i<n;i++){
-            if(possible[i]==0)
-            possible[i]=-1;
+
+        int sum=0;
+        for(int x:possible){
+            if(x==1)
+            sum+=1;
+            else
+            sum-=1;
         }
-        vector<int>preSum(n);
-        preSum[0]=possible[0];
-        for(int i=1;i<n;i++){
-            preSum[i]=preSum[i-1]+possible[i];
-        }
-        int sum=preSum[n-1];
+        int alice=0;
         for(int i=0;i<n-1;i++){
-            int alice=preSum[i];
+            if(possible[i]==1)
+            alice+=1;
+            else
+            alice-=1;
             int bob=sum-alice;
             if(alice>bob)
             return i+1;
