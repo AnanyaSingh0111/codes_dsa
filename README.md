@@ -75,6 +75,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3096-minimum-levels-to-gain-more-points](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3096-minimum-levels-to-gain-more-points) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
@@ -356,6 +357,7 @@
 | [0724-find-pivot-index](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [3096-minimum-levels-to-gain-more-points](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3096-minimum-levels-to-gain-more-points) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3904-smallest-stable-index-ii) |
