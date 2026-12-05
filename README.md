@@ -232,6 +232,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2278-percentage-of-letter-in-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3280-convert-date-to-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3280-convert-date-to-binary) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3775-reverse-words-with-same-vowel-count) |
@@ -313,6 +314,7 @@
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 ## Minimax
@@ -480,6 +482,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2578-split-with-minimum-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2578-split-with-minimum-sum) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
