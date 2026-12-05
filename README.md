@@ -125,6 +125,7 @@
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3360-stone-removal-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3842-toggle-light-bulbs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3847-find-the-score-difference-in-a-game) |
@@ -232,6 +233,7 @@
 | [2278-percentage-of-letter-in-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2278-percentage-of-letter-in-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3280-convert-date-to-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3280-convert-date-to-binary) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3856-trim-trailing-vowels](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3884-first-matching-character-from-both-ends) |
@@ -534,6 +536,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
