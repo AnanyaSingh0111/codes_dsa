@@ -89,6 +89,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3483-unique-3-digit-even-numbers) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3522-calculate-score-after-performing-instructions) |
+| [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -490,6 +491,7 @@
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -544,6 +546,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
+| [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
@@ -552,6 +555,7 @@
 | [0496-next-greater-element-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0739-daily-temperatures) |
+| [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 ## Sorting
 |  |
 | ------- |
