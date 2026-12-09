@@ -135,6 +135,7 @@
 | [3842-toggle-light-bulbs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3847-find-the-score-difference-in-a-game) |
 | [3925-concatenate-array-with-reverse](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3959-check-good-integer) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -301,6 +302,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
+| [3959-check-good-integer](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3959-check-good-integer) |
 | [3993-maximum-value-of-an-alternating-sequence](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3993-maximum-value-of-an-alternating-sequence) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Dynamic Programming
