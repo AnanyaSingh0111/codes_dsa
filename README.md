@@ -63,6 +63,7 @@
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2295-replace-elements-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -123,6 +124,7 @@
 | [0682-baseball-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2582-pass-the-pillow](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2582-pass-the-pillow) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
@@ -423,6 +425,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1357-apply-discount-every-n-orders) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1796-second-largest-digit-in-a-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1796-second-largest-digit-in-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
