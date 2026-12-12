@@ -98,6 +98,7 @@
 | [3719-longest-balanced-subarray-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3719-longest-balanced-subarray-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
@@ -297,6 +298,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3848-check-digitorial-permutation](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3848-check-digitorial-permutation) |
 | [3870-count-commas-in-range](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3870-count-commas-in-range) |
@@ -507,6 +509,7 @@
 | [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3993-maximum-value-of-an-alternating-sequence](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3993-maximum-value-of-an-alternating-sequence) |
@@ -605,6 +608,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3842-toggle-light-bulbs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3842-toggle-light-bulbs) |
