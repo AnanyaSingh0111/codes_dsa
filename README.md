@@ -60,6 +60,7 @@
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
@@ -564,6 +565,7 @@
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2104-sum-of-subarray-ranges](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -575,6 +577,7 @@
 | [0496-next-greater-element-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [3523-make-array-non-decreasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3523-make-array-non-decreasing) |
 ## Sorting
 |  |
