@@ -295,6 +295,7 @@
 | [0509-fibonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0877-stone-game) |
+| [1137-n-th-tribonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1137-n-th-tribonacci-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2139-minimum-moves-to-reach-target-score) |
@@ -341,6 +342,7 @@
 | [0877-stone-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0877-stone-game) |
 | [0894-all-possible-full-binary-trees](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0894-all-possible-full-binary-trees) |
 | [1048-longest-string-chain](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1048-longest-string-chain) |
+| [1137-n-th-tribonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1137-n-th-tribonacci-number) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -745,6 +747,7 @@
 | [0070-climbing-stairs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0509-fibonacci-number) |
 | [0894-all-possible-full-binary-trees](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0894-all-possible-full-binary-trees) |
+| [1137-n-th-tribonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/1137-n-th-tribonacci-number) |
 ## Number Theory
 |  |
 | ------- |
