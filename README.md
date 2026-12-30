@@ -285,6 +285,7 @@
 | [0012-integer-to-roman](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0441-arranging-coins) |
@@ -328,6 +329,7 @@
 | [0022-generate-parentheses](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -740,6 +742,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0509-fibonacci-number) |
 | [0894-all-possible-full-binary-trees](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0894-all-possible-full-binary-trees) |
 ## Number Theory
