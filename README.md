@@ -142,6 +142,7 @@
 | [3775-reverse-words-with-same-vowel-count](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3842-toggle-light-bulbs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3847-find-the-score-difference-in-a-game) |
+| [3894-traffic-signal-color](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3959-check-good-integer) |
 ## Depth-First Search
@@ -258,6 +259,7 @@
 | [3775-reverse-words-with-same-vowel-count](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3856-trim-trailing-vowels](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3941-password-strength) |
 ## Linked List
@@ -312,6 +314,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3894-traffic-signal-color) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3959-check-good-integer](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3959-check-good-integer) |
 | [3993-maximum-value-of-an-alternating-sequence](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3993-maximum-value-of-an-alternating-sequence) |
