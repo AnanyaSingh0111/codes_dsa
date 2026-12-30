@@ -117,6 +117,7 @@
 | [3904-smallest-stable-index-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3904-smallest-stable-index-ii) |
 | [3925-concatenate-array-with-reverse](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3925-concatenate-array-with-reverse) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -397,6 +398,7 @@
 | [3719-longest-balanced-subarray-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3719-longest-balanced-subarray-i) |
 | [3903-smallest-stable-index-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Matrix
 |  |
