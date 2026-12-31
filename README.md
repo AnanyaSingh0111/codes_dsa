@@ -276,6 +276,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0024-swap-nodes-in-pairs) |
 | [0203-remove-linked-list-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0203-remove-linked-list-elements) |
+| [0390-elimination-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0390-elimination-game) |
 | [0394-decode-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0509-fibonacci-number) |
 | [0894-all-possible-full-binary-trees](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0894-all-possible-full-binary-trees) |
@@ -288,6 +289,7 @@
 | [0067-add-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0202-happy-number) |
+| [0390-elimination-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0390-elimination-game) |
 | [0412-fizz-buzz](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
