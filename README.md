@@ -128,6 +128,7 @@
 | [0043-multiply-strings](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -223,6 +224,7 @@
 | [0389-find-the-difference](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0443-string-compression](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0443-string-compression) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0521-longest-uncommon-subsequence-i) |
@@ -293,6 +295,7 @@
 | [0202-happy-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0202-happy-number) |
 | [0390-elimination-game](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0390-elimination-game) |
 | [0412-fizz-buzz](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0441-arranging-coins](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
