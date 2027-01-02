@@ -256,6 +256,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2278-percentage-of-letter-in-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2278-percentage-of-letter-in-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
@@ -537,6 +538,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2139-minimum-moves-to-reach-target-score) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2578-split-with-minimum-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2578-split-with-minimum-sum) |
@@ -660,6 +662,7 @@
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0845-longest-mountain-in-array) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2951-find-the-peaks) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3345-smallest-divisible-digit-product-i) |
