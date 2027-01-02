@@ -258,6 +258,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2278-percentage-of-letter-in-string](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2278-percentage-of-letter-in-string) |
+| [2844-minimum-operations-to-make-a-special-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3280-convert-date-to-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3280-convert-date-to-binary) |
@@ -314,6 +315,7 @@
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2578-split-with-minimum-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2578-split-with-minimum-sum) |
 | [2582-pass-the-pillow](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2582-pass-the-pillow) |
+| [2844-minimum-operations-to-make-a-special-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3280-convert-date-to-binary](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3280-convert-date-to-binary) |
@@ -542,6 +544,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2578-split-with-minimum-sum](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2578-split-with-minimum-sum) |
+| [2844-minimum-operations-to-make-a-special-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
@@ -664,6 +667,7 @@
 | [0845-longest-mountain-in-array](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/0845-longest-mountain-in-array) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2844-minimum-operations-to-make-a-special-number](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [2951-find-the-peaks](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/2951-find-the-peaks) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnanyaSingh0111/codes_dsa/tree/master/3411-maximum-subarray-with-equal-products) |
